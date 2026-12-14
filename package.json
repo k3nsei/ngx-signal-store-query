@@ -46,7 +46,7 @@
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "@eslint/js": "10.0.1",
-    "@octokit/types": "18.0.0",
+    "@octokit/types": "19.0.0",
     "@playwright/test": "1.65.2",
     "@types/express": "5.0.6",
     "@types/node": "26.6.11",
