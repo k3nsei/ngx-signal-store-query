@@ -3,7 +3,7 @@ packages:
   - '!libs/**'
 
 allowBuilds:
-  '@parcel/watcher': false
+  '@parcel/watcher': true
   esbuild: true
   lmdb: false
   msgpackr-extract: false

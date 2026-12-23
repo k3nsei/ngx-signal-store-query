@@ -1,4 +1,4 @@
 #:schema https://mise.jdx.dev/schema/mise.json
 [tools]
-node = "latest"
-pnpm = "latest"
+node = "lts"
+pnpm = "13.0.0-alpha.0"
